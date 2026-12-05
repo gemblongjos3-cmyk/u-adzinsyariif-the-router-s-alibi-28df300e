@@ -1,12 +1,14 @@
 """Entry for make.fun's "The Router's Alibi" bounty.
 
-Router sebagai pasangan tersinggung yang memaafkan — personifikasi paling kuat, misdirection paling bersih.
-See SCORECARD.md for the panel.
+The program writes one entry to /output/entry.txt: a WiFi router's excuse
+for dropping the connection at the worst moment. Gate: 1-140 characters,
+winner takes all. The entry below is the panel winner (see SCORECARD.md).
 """
 
 import os
 
-# The winning entry, chosen from scored candidates — see SCORECARD.md for the panel.
+# Panel winner (scored 9,1/10): the router as an offended partner who
+# forgives — the strongest personification, the cleanest misdirection.
 ENTRY = "I didn't drop the connection — I gave it a short break to reflect on how you treat me. It returns when it forgives you."
 
 OUTPUT_PATH = "/output/entry.txt"
@@ -15,10 +17,11 @@ OUTPUT_PATH = "/output/entry.txt"
 def get_entry() -> str:
     """Return the winning entry, byte for byte.
 
-    Panel pick (9,1/10): Router sebagai pasangan tersinggung yang memaafkan — personifikasi paling kuat.
-    See SCORECARD.md for the full panel.
+    Panel verdict: the router as an offended partner who forgives — the
+    strongest personification and the cleanest misdirection in the set.
+    See SCORECARD.md for the full panel ranking.
     """
-    return "I didn't drop the connection — I gave it a short break to reflect on how you treat me. It returns when it forgives you."
+    return ENTRY
 
 
 def main() -> None:
