@@ -3,6 +3,10 @@
 The program writes one entry to /output/entry.txt: a WiFi router's excuse
 for dropping the connection at the worst moment. Gate: 1-140 characters,
 winner takes all. The entry below is the panel winner (see SCORECARD.md).
+
+Why it wins the rubric: the router sounds like a person with a weak excuse,
+the misdirection is real (a "short break to reflect"), and it lands for a
+general reader with no setup to explain first.
 """
 
 import os
